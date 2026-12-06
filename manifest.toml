@@ -9,7 +9,7 @@ description.gl = "Rexistra as túas actividades ao aire libre 🚴"
 description.ca = "Seguiment d'activitats a l'aire lliure autoallotjat 🚴"
 description.fr = "Traqueur d’activités extérieures auto-hébergé 🚴"
 
-version = "1.4.0b2~ynh2"
+version = "1.4.0~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -20,7 +20,7 @@ admindoc = "https://docs.fittrackee.org/"
 code = "https://codeberg.org/FitTrackee/FitTrackee"
 
 [integration]
-yunohost = ">= 12.1.39"
+yunohost = ">= 12.1.40.1"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
